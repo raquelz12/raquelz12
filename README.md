@@ -4,10 +4,11 @@ Full Stack Engineer. Me gusta construir productos de principio a fin
 y cada vez me interesa más el mundo de los datos y de conectar con el cliente.
 
 ## Stack
-**Frontend:** React · TypeScript · HTML/CSS
-**Backend:** Node.js · Express · SQL
+**Frontend:** React · Next.js · TypeScript · Tailwind CSS · HTML/CSS
+**Backend:** Node.js · Express · SQL · Supabase (PostgreSQL)
+**IA:** Vercel AI SDK · Gemini · Claude Code
 **Calidad:** Selenium · Vitest · Jenkins · Docker
-**Otros:** Git · GitHub Actions
+**Otros:** Git · GitHub Actions · Vercel
 
 ## Proyectos destacados
 - **[SaaS-O-Matic](https://github.com/raquelz12/saas-o-matic)**: simulador de suscripciones SaaS multi-divisa,
