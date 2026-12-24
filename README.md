@@ -13,11 +13,13 @@ y cada vez me interesa más el mundo de los datos y de conectar con el cliente.
 - **[SaaS-O-Matic](https://github.com/raquelz12/saas-o-matic)**: simulador de suscripciones SaaS multi-divisa,
   desarrollado con Spec-Driven Development y asistencia de IA.
 - **[TFG: automatización de pruebas funcionales](https://github.com/raquelz12/TFGFinanceApp)**: Selenium, Jenkins y Docker.
-- **[RVWD](https://github.com/raquelz12/RVWD)**: actualmente trabajando en esta red social musical.
+- **[RVWD](https://github.com/raquelz12/RVWD)**: actualmente trabajando en esta red social musical. [Ver demo](https://rvwd-demo.vercel.app/)
+- **[Mesa de soporte](https://github.com/raquelz12/mesa-soporte)**: clasifica correos de soporte con un LLM y los reparte
+  en tableros kanban que se actualizan en directo. Next.js, Supabase y Vercel AI SDK. [Ver demo](https://mesa-soporte-zeta.vercel.app)
 
 ## Títulos
 - Ingeniería Informática, UEMC
 - C1, Cambridge
 
 ## Contacto
-[LinkedIn](www.linkedin.com/in/raquel-arnaiz-minguez)
+[LinkedIn](https://www.linkedin.com/in/raquel-arnaiz-minguez)
