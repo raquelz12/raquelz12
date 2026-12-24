@@ -1,7 +1,7 @@
 # Hola, soy Raquel
 
 Full Stack Engineer. Me gusta construir productos de principio a fin
-y cada vez me interesa más el mundo de los datos.
+y cada vez me interesa más el mundo de los datos y de conectar con el cliente.
 
 ## Stack
 **Frontend:** React · TypeScript · HTML/CSS
